@@ -1,0 +1,43 @@
+body {
+    color: black;
+    background-color: #0044ff;
+}
+
+.logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    text-align: center;
+}
+
+img {
+    border-radius: 4%;
+}
+
+h1 {
+    background-color: #00ccff;
+    border: solid 5px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.busInfo {
+    text-align: left;
+    background-color: #00ffff;
+    border-radius: 12px;
+    border: solid 5px blue;
+    padding: 0px 0px 50px 50px;
+}
+
+.socials {
+    text-align: center;
+    background-color: #00ffff;
+    border-radius: 12px;
+    border: solid 5px blue;
+}
+
+.footer {
+    color: white;
+    font-style: italic;
+    text-align: center;
+}
